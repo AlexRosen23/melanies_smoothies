@@ -129,7 +129,7 @@ Streamlit re-runs the script from top to bottom on every interaction.
 - Ingredients stored as one string, as the course table expects.
 - Whether a hosted copy exists is unknown; nothing in the repo records one.
 - Only the headless stub run above has been recorded; real-Snowflake behaviour is unverified.
-- No license file, so default copyright applies.
+- MIT License (see LICENSE).
 
 ## 9. Change log
 

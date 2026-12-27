@@ -162,4 +162,4 @@ GitHub Actions is enabled on this repository, but it has no workflow files, so n
 
 - [Fruityvice API](https://fruityvice.com) (public, no key).
 - [Streamlit connections](https://docs.streamlit.io/develop/api-reference/connections/st.connection).
-- No license file is included, so default copyright applies.
+- MIT License, Copyright (c) 2026 Alex T. Rosen, for the code in this repository. See [LICENSE](LICENSE).
